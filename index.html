@@ -1,4 +1,9 @@
-<!doctype html><html><head><title>PalmAI API Key</title><style>body{background:#0b0b12;color:#fff;font-family:system-ui;text-align:center;padding:40px}button{background:#7c3aed;color:#fff;padding:14px 24px;border:0;border-radius:12px}</style></head>
-<body><h1>PalmAI API</h1><p>Owner Jayden Imel</p><button onclick="getKey()">Get API Key</button><pre id="k"></pre>
-<script>async function getKey(){let r=await fetch('https://palmai-api.areturns13.workers.dev/v1/keys',{method:'POST'});let j=await r.json();document.getElementById('k').textContent=j.api_key||JSON.stringify(j)}</script>
+<!doctype html><html><head><title>PalmAI API Key</title><link rel="stylesheet" href="css/style.css"></head>
+<body style="text-align:center;padding:40px"><h1>PalmAI API</h1><p>Owner Jayden Imel</p>
+<button onclick="location.href='https://github.com/login'">GitHub Login</button>
+<button onclick="location.href='https://accounts.google.com'">Google Login</button>
+<form><input type="email" placeholder="Email"><input type="password" placeholder="Password"><button>Sign Up</button><button>Login</button></form>
+<button onclick="getKey()">Get API Key</button><pre id="k"></pre>
+<script src="js/api-key.js"></script>
+<script>async function getKey(){let j=await window.getKey();k.textContent=j.api_key}</script>
 </body></html>
